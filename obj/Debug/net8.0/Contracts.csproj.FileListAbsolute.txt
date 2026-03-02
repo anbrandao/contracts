@@ -1,0 +1,12 @@
+C:\Repos\Workspace\CloudGames2F\contracts\bin\Debug\net8.0\Contracts.deps.json
+C:\Repos\Workspace\CloudGames2F\contracts\bin\Debug\net8.0\Contracts.dll
+C:\Repos\Workspace\CloudGames2F\contracts\bin\Debug\net8.0\Contracts.pdb
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.AssemblyInfoInputs.cache
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.AssemblyInfo.cs
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.csproj.CoreCompileInputs.cache
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.sourcelink.json
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.dll
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\refint\Contracts.dll
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\Contracts.pdb
+C:\Repos\Workspace\CloudGames2F\contracts\obj\Debug\net8.0\ref\Contracts.dll
