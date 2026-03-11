@@ -34,7 +34,7 @@
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {},
-        "https://pkgs.dev.azure.com/andrebrandao08612/User-api/_packaging/cloudgames-feed/nuget/v3/index.json": {}
+        "https://pkgs.dev.azure.com/andrebrandao08612/contracts/_packaging/cloudgames-feed/nuget/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
